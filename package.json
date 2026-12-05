@@ -9,7 +9,9 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "flowcl-node-api-client": "^1.1.5",
     "next": "14.2.3",
+    "nodemailer": "^6.7.2",
     "react": "^18",
     "react-dom": "^18"
   },
