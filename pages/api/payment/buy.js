@@ -1,15 +1,9 @@
 import nodemailer from 'nodemailer';
 import FlowApi from 'flowcl-node-api-client';
-
-// TODO: .env
-const configFlow = {
-    "apiKey": "27FA3AD1-188B-4EC2-BDFB-3D4L743BA5FA",
-    "secretKey": "a22029936dd2a9c8056b33c41503ca76557ae9a8",
-    "apiURL": "https://sandbox.flow.cl/api",
-    "baseURL": "https://df6b-2803-c180-2002-7e5d-e40f-1992-dfdc-404d.ngrok.io/"
-}
+import { getFlowConfig } from '../../../lib/flowConfig';
 
 async function createOrderPayment() {
+    const configFlow = getFlowConfig();
     // TODO: step one! save data into db or firebase .... create new method.
     const optional = {
         "rut": "9999999-9",
